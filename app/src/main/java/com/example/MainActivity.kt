@@ -37,7 +37,6 @@ import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Dashboard
 import androidx.compose.material.icons.filled.FolderOpen
 import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.PlayCircleOutline
 import androidx.compose.material.icons.filled.PowerSettingsNew
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.material.icons.filled.Tune
@@ -217,7 +216,6 @@ fun LiteEmuApp(viewModel: EmulatorViewModel = viewModel()) {
           currentTab = it
         },
         onOpenTopDestination = { dest -> topDestination = dest },
-        onShowPreloader = { showPreloader = true },
         onRequestCloseApp = { showExitConfirmDialog = true },
         onActivateLowPower = {
           viewModel.activateLowPowerMode()
@@ -343,7 +341,6 @@ fun LiteEmuContent(
   snackbarHostState: SnackbarHostState,
   onTabSelected: (StudioTab) -> Unit,
   onOpenTopDestination: (TopMenuDestination) -> Unit,
-  onShowPreloader: () -> Unit,
   onRequestCloseApp: () -> Unit,
   onActivateLowPower: () -> Unit,
   onApplyPreset: (GamePreset) -> Unit,
@@ -535,17 +532,6 @@ fun LiteEmuContent(
                   modifier = Modifier.testTag("dropdown_games"),
                 )
                 DropdownMenuItem(
-                  text = { Text(stringResource(R.string.menu_preview_preloader)) },
-                  leadingIcon = {
-                    Icon(Icons.Filled.PlayCircleOutline, contentDescription = null)
-                  },
-                  onClick = {
-                    overflowMenuExpanded = false
-                    onShowPreloader()
-                  },
-                  modifier = Modifier.testTag("dropdown_preloader"),
-                )
-                DropdownMenuItem(
                   text = { Text(stringResource(R.string.action_close)) },
                   leadingIcon = {
                     Icon(
@@ -731,7 +717,6 @@ fun LiteEmuDashboardPreview() {
       snackbarHostState = remember { SnackbarHostState() },
       onTabSelected = {},
       onOpenTopDestination = {},
-      onShowPreloader = {},
       onRequestCloseApp = {},
       onActivateLowPower = {},
       onApplyPreset = {},
@@ -777,7 +762,6 @@ fun LiteEmuControllersPreview() {
       snackbarHostState = remember { SnackbarHostState() },
       onTabSelected = {},
       onOpenTopDestination = {},
-      onShowPreloader = {},
       onRequestCloseApp = {},
       onActivateLowPower = {},
       onApplyPreset = {},

@@ -317,7 +317,6 @@
     <div class="top-actions">
       <button class="icon-btn" id="btn-top-controls">🎮 Controles</button>
       <button class="icon-btn" id="btn-top-games">📂 Buscar Jogos</button>
-      <button class="icon-btn" id="btn-top-preloader">▶ Pre-loader</button>
       <button class="icon-btn danger" id="btn-top-close" aria-label="Fechar">✕ Fechar</button>
     </div>
   </header>
@@ -544,7 +543,6 @@
 
     window.addEventListener('resize', updatePreloaderImage);
     document.getElementById('btn-skip-preloader').onclick = () => document.getElementById('preloader').classList.add('hidden');
-    document.getElementById('btn-top-preloader').onclick = runPreloader;
 
     function recommendedRenderer() {
       if (state.gpuTier === 'no_gpu') return 'software';
