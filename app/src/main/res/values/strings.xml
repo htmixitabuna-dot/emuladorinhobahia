@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">LiteEmu</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Painel</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_export">Exportar</string>
+
+    <!-- Hero & Dashboard -->
+    <string name="hero_badge_low_ram">OTIMIZADO ATÉ 4 GB RAM</string>
+    <string name="hero_title">LiteEmu Studio</string>
+    <string name="hero_subtitle">Perfis enxutos e escolha inteligente de renderização para rodar jogos Android sem travamentos em PCs limitados.</string>
+    <string name="cta_apply_low_consumption">Ativar Modo Menor Consumo (4 GB)</string>
+    <string name="cta_open_renderer_settings">Ajustar Renderização</string>
+    <string name="section_memory_budget">Orçamento de Memória do PC</string>
+    <string name="section_quick_presets">Perfis Prontos para PC Limitado</string>
+    <string name="section_active_pipeline">Pipeline Gráfico Atual</string>
+
+    <!-- Memory Labels -->
+    <string name="mem_host_os">Sistema Host</string>
+    <string name="mem_guest_ram">RAM Emulador</string>
+    <string name="mem_vram_overhead">VRAM / Render</string>
+    <string name="mem_free_headroom">Folga Livre</string>
+    <string name="status_optimal">Estável sem travamentos</string>
+    <string name="status_balanced">Uso moderado — feche abas no PC</string>
+    <string name="status_critical">Risco de travamento / swap em disco</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configurações de Desempenho</string>
+    <string name="settings_low_power_title">Priorizar modo de menor consumo</string>
+    <string name="settings_low_power_desc">Seleciona automaticamente o renderizador com menor sobrecarga para sua GPU, reduz cache de texturas e limita efeitos pesados.</string>
+    <string name="settings_renderer_section">Renderização Gráfica</string>
+    <string name="settings_renderer_hint">Alterne entre processamento via CPU (Software) ou aceleração por GPU (OpenGL / Vulkan).</string>
+    <string name="renderer_software_title">Renderização via Software</string>
+    <string name="renderer_software_tag">SwiftShader / CPU</string>
+    <string name="renderer_software_desc">Dispensa driver de vídeo avançado e evita falhas gráficas em PCs antigos, porém consome mais CPU.</string>
+    <string name="renderer_opengl_title">Aceleração OpenGL ES</string>
+    <string name="renderer_opengl_tag">Hardware • ANGLE / GL</string>
+    <string name="renderer_opengl_desc">Menor uso de RAM e excelente compatibilidade com GPUs integradas (Intel HD / UHD) em PCs de 4 GB.</string>
+    <string name="renderer_vulkan_title">Aceleração Vulkan</string>
+    <string name="renderer_vulkan_tag">Hardware • Baixo Overhead</string>
+    <string name="renderer_vulkan_desc">Menor carga na CPU e quadros mais estáveis em GPUs modernas compatíveis com Vulkan 1.1+.</string>
+    <string name="badge_recommended">RECOMENDADO</string>
+    <string name="badge_lowest_ram">MENOR CONSUMO</string>
+
+    <!-- Host & Allocation -->
+    <string name="settings_host_section">Hardware do PC Host</string>
+    <string name="label_host_ram">Memória RAM Total do PC</string>
+    <string name="label_host_os">Sistema Operacional do PC</string>
+    <string name="label_gpu_tier">Tipo de Placa de Vídeo (GPU)</string>
+    <string name="settings_emulator_section">Alocação do Emulador</string>
+    <string name="label_guest_ram">RAM dedicada ao Emulador</string>
+    <string name="label_cpu_cores">Núcleos de CPU (vCPU)</string>
+    <string name="label_resolution">Resolução da Tela</string>
+    <string name="label_dpi">Densidade (DPI)</string>
+    <string name="label_fps_cap">Limite de FPS</string>
+    <string name="toggle_zram">Ativar compressão ZRAM no guest</string>
+    <string name="toggle_zram_desc">Compacta páginas ociosas para evitar quedas por falta de RAM.</string>
+    <string name="toggle_texture_cache">Cache de texturas reduzido</string>
+    <string name="toggle_texture_cache_desc">Limita uso de VRAM e memória compartilhada em GPUs integradas.</string>
+    <string name="toggle_disable_shadows">Desativar sombras dinâmicas e MSAA</string>
+    <string name="toggle_disable_shadows_desc">Ganha fluidez extra em PCs com até 4 GB de RAM.</string>
+
+    <!-- Export / Preview -->
+    <string name="export_title">Preview &amp; Exportação</string>
+    <string name="export_subtitle">Visualize o perfil configurado e exporte as flags reais para usar no seu PC.</string>
+    <string name="preview_card_title">Pré-visualização do Perfil</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="action_save">Salvar arquivo</string>
+    <string name="msg_copied">Configuração copiada para a área de transferência.</string>
+    <string name="msg_saved">Arquivo de configuração salvo com sucesso.</string>
+    <string name="msg_low_power_applied">Modo de menor consumo ativado para PC limitado.</string>
+    <string name="msg_preset_applied">Perfil aplicado com sucesso.</string>
+
+    <!-- Pre-loader -->
+    <string name="preloader_status_init">Inicializando perfis para PCs de até 4 GB…</string>
+    <string name="preloader_status_ready">Ambiente pronto para configurar</string>
+    <string name="preloader_skip">Entrar</string>
+
+    <!-- Top Menu & Controllers -->
+    <string name="menu_controls">Controles</string>
+    <string name="menu_games">Buscar Jogos</string>
+    <string name="menu_more">Mais opções</string>
+    <string name="menu_preview_preloader">Ver Pre-loader</string>
+    <string name="controls_title">Controles PC &amp; Android</string>
+    <string name="controls_subtitle">Configure teclado/mouse no PC e escolha ou teste controles compatíveis com Android.</string>
+    <string name="controls_detected_section">Controles Conectados Agora</string>
+    <string name="controls_rescan">Reescanear</string>
+    <string name="controls_none_detected">Nenhum gamepad físico conectado neste dispositivo no momento.</string>
+    <string name="controls_pc_section">Mapeamento de Teclado e Mouse (PC)</string>
+    <string name="controls_market_section">Controles do Mercado Compatíveis</string>
+    <string name="controls_protocol_label">Protocolo de Entrada</string>
+    <string name="controls_mouse_sens">Sensibilidade do Mouse</string>
+    <string name="controls_smart_cursor">Travar cursor na mira (Smart-Cursor)</string>
+    <string name="controls_smart_cursor_desc">Ideal para jogos de tiro e câmera em 3ª pessoa no PC.</string>
+
+    <!-- Game Search & Import -->
+    <string name="games_title">Buscar Jogos para o Emulador</string>
+    <string name="games_subtitle">Selecione arquivos .APK, .XAPK ou .OBB salvos no aparelho, USB ou pasta compartilhada com o PC e gere o comando de importação.</string>
+    <string name="games_search_hint">Filtrar por nome ou formato (.apk, .xapk)…</string>
+    <string name="games_pick_button">Selecionar do Armazenamento / PC</string>
+    <string name="games_empty_title">Nenhum jogo selecionado ainda</string>
+    <string name="games_empty_desc">Toque no botão acima para buscar arquivos .apk, .xapk, .obb ou .zip e preparar o envio ao emulador no PC.</string>
+    <string name="games_script_title">Comandos de Importação para o PC</string>
+    <string name="games_copy_script">Copiar Comandos</string>
+    <string name="msg_games_script_copied">Comandos de importação copiados.</string>
+    <string name="msg_controller_updated">Perfil de controle atualizado na configuração.</string>
+
+    <!-- Close & Exit Confirmation -->
+    <string name="action_close">Fechar</string>
+    <string name="exit_dialog_title">Deseja sair?</string>
+    <string name="exit_dialog_message">Tem certeza que deseja fechar o aplicativo? Suas configurações salvas permanecem preservadas.</string>
+    <string name="exit_dialog_confirm">Sair</string>
+    <string name="exit_dialog_cancel">Cancelar</string>
+</resources>
